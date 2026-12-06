@@ -2,7 +2,6 @@ package main
 
 const (
 	portfolioRepository = "https://github.com/RobsonUszacki/portfolio-go"
-	portfolioSite       = "https://portfolio-uulq.onrender.com/"
 	raffleRepository    = "https://github.com/RobsonUszacki/raffle_system"
 	raffleSite          = "https://raffle-system-2vx6.onrender.com/"
 	pucrsName           = "Pontifícia Universidade Católica do Rio Grande do Sul"
@@ -102,7 +101,7 @@ var pt = pageData{
 			Technologies: []string{"Angular", "TypeScript", "Go", "Gin"}},
 		{Name: "Portfólio", Summary: "Portfólio pessoal com páginas geradas estaticamente.",
 			Description: "Criei a versão original com templates Go e migrei a renderização para o build para eliminar a espera pelo servidor.",
-			Slug:        "portfolio", Image: "project-portfolio.png", RepositoryURL: portfolioRepository, SiteURL: portfolioSite,
+			Slug:        "portfolio", Image: "project-portfolio.png", RepositoryURL: portfolioRepository,
 			Technologies: []string{"Go", "HTML", "CSS"}},
 		{Name: "Sistema de Sorteios", Summary: "API e interface para registrar apostas e realizar sorteios.",
 			Description: "Implementei o cadastro de apostas, o processamento do sorteio e uma interface web ligada à API REST.",
@@ -173,7 +172,7 @@ var en = pageData{
 			Technologies: []string{"Angular", "TypeScript", "Go", "Gin"}},
 		{Name: "Portfolio", Summary: "Personal portfolio with statically generated pages.",
 			Description: "I built the original site with Go templates and moved rendering to build time to remove server startup delays.",
-			Slug:        "portfolio", Image: "project-portfolio.png", RepositoryURL: portfolioRepository, SiteURL: portfolioSite,
+			Slug:        "portfolio", Image: "project-portfolio.png", RepositoryURL: portfolioRepository,
 			Technologies: []string{"Go", "HTML", "CSS"}},
 		{Name: "Raffle System", Summary: "API and web interface for recording entries and running raffles.",
 			Description: "I implemented entry registration, the draw logic, and a web interface connected to the REST API.",

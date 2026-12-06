@@ -2,7 +2,7 @@
 
 Bilingual developer portfolio. The project gallery features a Go and React tool for generating hex-based biome maps and an Angular and Go character-sheet application.
 
-[View the public preview](https://portfolio-preview.public-preview-18c1a387e96244b19dc688e5d46d4b53.workers.dev/)
+[Visit robsonuszacki.dev](https://robsonuszacki.dev/)
 
 ## Build locally
 
