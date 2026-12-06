@@ -1,0 +1,27 @@
+{{define "_head"}}
+<!DOCTYPE html>
+<html lang="{{.Lang}}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {{$description := .HomeIntro}}
+    {{if eq .File (index .Navigation 1).File}}{{$description = .Summary}}{{end}}
+    {{if eq .File (index .Navigation 2).File}}{{$description = .ProjectIntro}}{{end}}
+    {{if eq .File (index .Navigation 3).File}}{{$description = .ContactIntro}}{{end}}
+    <title>{{if eq .File "index.html"}}Robson Uszacki — {{.Role}}{{else}}{{.Heading}} — Robson Uszacki{{end}}</title>
+    <meta name="description" content="{{$description}}">
+    <link rel="canonical" href="{{.Canonical}}">
+    <link rel="alternate" hreflang="{{.Lang}}" href="{{.Canonical}}">
+    <link rel="alternate" hreflang="{{.OtherLang}}" href="{{.AlternateCanonical}}">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Robson Uszacki — {{.Role}}">
+    <meta property="og:description" content="{{$description}}">
+    <meta property="og:url" content="{{.Canonical}}">
+    <meta property="og:image" content="https://robsonuszacki.dev/static/images/project-portfolio.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{.AssetPrefix}}static/css/style.css">
+    <link rel="icon" type="image/png" href="{{.AssetPrefix}}static/images/favicon.png">
+</head>
+{{end}}
