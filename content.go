@@ -62,9 +62,10 @@ var pt = pageData{
 	ContactIntro: "Quer conversar sobre uma vaga, um projeto ou desenvolvimento de software? Você pode me encontrar por aqui.",
 	Bullets: []string{
 		"Desenvolvo funcionalidades completas, da persistência de dados e APIs REST em Java e Spring Boot à integração com interfaces Angular.",
-		"Uso agentes de código para agilizar a investigação de bugs, a implementação e a revisão de funcionalidades. Confiro as mudanças sugeridas e valido o resultado com testes.",
+		"Investigo bugs em fluxos que passam pelo Angular, pelas APIs Java e Spring Boot e pelo MongoDB. Reproduzo o problema e identifico a causa. Escrevo e executo testes para validar a correção.",
+		"Uso Claude Code para rastrear fluxos no código legado, explorar opções de implementação e levantar casos de teste. Reviso as alterações sugeridas e executo os testes antes de concluir a tarefa.",
 		"Refatoro e modernizo sistemas legados para facilitar a manutenção e a evolução do código.",
-		"Investigo e corrijo bugs, desenvolvo e executo testes e participo de revisões de código.",
+		"Participo de revisões de código.",
 		"Iniciei o estágio em março de 2025 na Dev Academy, com formação prática em desenvolvimento de software, arquitetura e métodos ágeis.",
 	},
 	Skills: []skill{
@@ -134,9 +135,10 @@ var en = pageData{
 	ContactIntro: "If you’d like to talk about a role, a project, or software development, here’s where to reach me.",
 	Bullets: []string{
 		"Build end-to-end features, from database persistence and REST APIs in Java and Spring Boot to Angular interfaces.",
-		"Use coding agents to speed up bug investigation, feature implementation, and review. Check the proposed changes and validate the results with tests.",
+		"Investigate bugs across Angular, Java and Spring Boot APIs, and MongoDB. Reproduce the issue, identify its cause, and write and run tests to verify the fix.",
+		"Use Claude Code to trace flows through legacy code, explore implementation options, and identify test cases. Review the proposed changes and run the tests before completing the task.",
 		"Refactor and modernize legacy systems to help the codebase stay maintainable and extensible.",
-		"Investigate and fix bugs, write and run tests, and take part in code reviews.",
+		"Take part in code reviews.",
 		"Started my internship in March 2025 through Dev Academy, a hands-on program in software development, architecture, and agile methods.",
 	},
 	Skills: []skill{
