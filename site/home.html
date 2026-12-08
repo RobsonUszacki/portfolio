@@ -51,6 +51,12 @@
                             <p>{{$p.Summary}}</p>
                         </div>
                     </a>
+                    {{if $p.SiteURL}}
+                    <div class="card-copy project-actions">
+                        <a class="button primary" href="{{$p.SiteURL}}" aria-label="{{$.LiveSite}} — {{$p.Name}}">{{$.LiveSite}}</a>
+                        {{if $p.RepositoryURL}}<a class="button secondary" href="{{$p.RepositoryURL}}" aria-label="{{$.Repository}} — {{$p.Name}}">{{$.Repository}}</a>{{end}}
+                    </div>
+                    {{end}}
                 </article>
                 {{end}}
                 {{end}}

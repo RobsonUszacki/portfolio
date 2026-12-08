@@ -2,6 +2,8 @@ package main
 
 const (
 	portfolioRepository = "https://github.com/RobsonUszacki/portfolio-go"
+	hexmapRepository    = "https://github.com/RobsonUszacki/hexmap-biomas-tcc"
+	hexmapSite          = "https://hexmap.robsonuszacki.dev/"
 	raffleRepository    = "https://github.com/RobsonUszacki/raffle_system"
 	raffleSite          = "https://raffle-system-2vx6.onrender.com/"
 	pucrsName           = "Pontifícia Universidade Católica do Rio Grande do Sul"
@@ -93,6 +95,7 @@ var pt = pageData{
 			Summary:     "TCC em Ciência da Computação na PUCRS. Ferramenta para gerar e editar mapas de biomas para RPG de mesa.",
 			Description: "Desenvolvi uma ferramenta que gera mapas em uma grade hexagonal. A API em Go usa campos de ruído, altitude, temperatura, umidade e restrições de vizinhança para definir os biomas. Na interface em React e TypeScript, é possível pintar células, marcar regiões que devem permanecer intactas e regenerar apenas a área selecionada. A captura mostra um mapa gerado na aplicação.",
 			Image:       "project-mapa-biomas.webp", ImageAlt: "Mapa gerado na aplicação, com costa, floresta, montanhas nevadas e rios ao lado dos controles de geração.",
+			RepositoryURL: hexmapRepository, SiteURL: hexmapSite,
 			Technologies: []string{"Go", "React", "TypeScript"}},
 		{Slug: "ficha-tormenta20", Name: "FichaTormenta20", Featured: true,
 			Summary:     "Ficha interativa para RPG de mesa, com edição de atributos, perícias, poderes e inventário.",
@@ -164,6 +167,7 @@ var en = pageData{
 			Summary:     "My undergraduate thesis in Computer Science at PUCRS. A tool for generating and editing biome maps for tabletop RPGs.",
 			Description: "I built a tool that generates maps on a hex grid. The Go API combines noise fields, elevation, temperature, humidity, and neighbor constraints to assign biomes. The React and TypeScript interface lets users paint cells, protect existing regions, and regenerate only a selected area. The screenshot shows a map generated in the application.",
 			Image:       "project-mapa-biomas.webp", ImageAlt: "Generated map showing coastline, forest, snowy mountains, and rivers next to the generation controls.",
+			RepositoryURL: hexmapRepository, SiteURL: hexmapSite,
 			Technologies: []string{"Go", "React", "TypeScript"}},
 		{Slug: "ficha-tormenta20", Name: "FichaTormenta20", Featured: true,
 			Summary:     "An interactive tabletop RPG character sheet for editing attributes, skills, powers, and inventory.",
